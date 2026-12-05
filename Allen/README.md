@@ -10,6 +10,10 @@ The original annotation image (annotation_full.nii.gz) uses a float32 datatype t
 python remap_annotation.py
 ```
 
+## Mesh
+
+`3d-allen-f-brain.glb` is the Human Reference Atlas [3D Reference Organ for Brain, Female v1.4](https://doi.org/10.48539/HBM674.NTLM.353) (CC BY 4.0): the Allen structures as 283 named meshes (left and right, plus optic chiasm). It is Draco-compressed with [glTF Transform](https://gltf-transform.dev/) (12 MB to 2.6 MB); names and structure are unchanged. View it with the NiiVue [glb-loader](https://github.com/niivue/glb-loader).
+
 ## Links
 
  - [Original images and license](https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405).
@@ -18,3 +22,4 @@ python remap_annotation.py
 ## Citation
 
  - Ding SL, Royall JJ, ... Lein ES([2016](https://pubmed.ncbi.nlm.nih.gov/27418273/)) Comprehensive cellular-resolution atlas of the adult human brain. J Comp Neurol. 524(16):3127-481 doi: 10.1002/cne.24080
+ - Browne K, Schlehlein H (2024) 3D Reference Organ for Brain, Female v1.4. HuBMAP. doi: 10.48539/HBM674.NTLM.353
